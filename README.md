@@ -1,5 +1,5 @@
 Практическая работа №22
-Автор: Магдеев Заур Группа: ИСП-254
+Автор: Коновалов Александр Группа: ИСП-254
 
 Тема
 Dictionary и HashSet в C#.
@@ -20,3 +20,6 @@ Dictionary и HashSet в C#.
 
 Почему для поиска по неизвестному ключу удобно использовать TryGetValue()?
 Ответ: потому что если ключа нет то просто вернет false, если ключ есть вернут true.
+
+<img width="521" height="373" alt="result-Konovalov" src="https://github.com/user-attachments/assets/f08f4e7f-c956-44cd-bfba-959c66b9766e" />
+
